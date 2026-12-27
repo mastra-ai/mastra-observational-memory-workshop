@@ -1,3 +1,6 @@
+> [!NOTE]
+> This repository is archived and no longer maintained. For current Mastra workshops, see [mastra-ai/workshops](https://github.com/mastra-ai/workshops).
+
 # Observational Memory Workshop
 
 Workshop materials for building AI agents with Observational Memory using [Mastra](https://mastra.ai).
